@@ -1,0 +1,32 @@
+# config.py
+# Цвета оформления
+COLOR_PRIMARY = '#6366F1'
+COLOR_PRIMARY_LIGHT = '#818CF8'
+COLOR_PRIMARY_DARK = '#4F46E5'
+COLOR_BG = '#0F0F0F'
+COLOR_BG_LIGHT = '#1A1A1A'
+COLOR_CARD = '#2D2D2D'
+COLOR_CARD_LIGHT = '#3A3A3A'
+COLOR_TEXT = '#FFFFFF'
+COLOR_TEXT_SECONDARY = '#A0A0A0'
+COLOR_SUCCESS = '#10B981'
+COLOR_ERROR = '#EF4444'
+COLOR_WARNING = '#F59E0B'
+
+# Rendezvous сервер (только для поиска комнат)
+RENDEZVOUS_SERVER = "localhost"  # Можно оставить локальным
+RENDEZVOUS_PORT = 5555
+USE_LOCAL_RENDEZVOUS = True
+
+# Настройки P2P
+P2P_CONNECTION_TIMEOUT = 15
+MAX_PEER_CONNECTION_ATTEMPTS = 10
+
+# Режим работы (host-based P2P)
+P2P_MODE = "HOST_BASED"  # HOST_BASED или MESH
+
+# Настройки аудио
+CHUNK = 1024
+FORMAT = 'paInt16'  # Должно быть 'paInt16', 'paInt32' или 'paFloat32'
+CHANNELS = 1
+RATE = 44100
